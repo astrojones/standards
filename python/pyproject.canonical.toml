@@ -57,7 +57,7 @@ dev = [
     "pytest-asyncio>=1.4",
     "pytest-cov>=7.1",
     "ruff>=0.17",
-    "ty>=0.0.100",
+    "ty>=1.2.0",
     "pre-commit>=4.7",
     # VARIANT(http-tests): no extra dep — httpx2 ships `httpx2.MockTransport`.
     # respx only patches `httpx`, so it does not work with httpx2.
